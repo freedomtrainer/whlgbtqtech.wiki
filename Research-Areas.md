@@ -6,6 +6,7 @@ This area covers any areas that we as individuals are vulnerable to security bre
 
 Data Security Best Practices: 
 * By device
+
 Understanding the Data You Generate: 
 * By Device
 * Social Media Data
