@@ -4,9 +4,9 @@
 
 This area covers any areas that we as individuals are vulnerable to security breaches or information loss. This can include our private information on social media sites, ways we handle our personal devices, website that harvest our information. We want to gather as many sites and sources as possible so we know all of the sources of entry.
 
-### Data Security Best Practices: 
+###Data Security Best Practices: 
 * By device
-### Understanding the Data You Generate: 
+###Understanding the Data You Generate: 
 * By Device
 * Social Media Data
 * Ways This Data Can Be Used
