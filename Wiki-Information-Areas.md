@@ -1,4 +1,4 @@
-# Types of Data Being Generated
+# Wiki Information Areas
 
 ## Personal/Individual Data (Social media, communications, etc.)
 
@@ -11,9 +11,9 @@ Data Security Best Practices:
 Understanding the Data You Generate: 
 * By device
 * Social media data
-* For advertisers
+* Collected by advertisers
 * Ways your data can be used
-* Controlling the data You create
+* Controlling the data you create
 
 ## Personal rights and responsibilities/legal
 
@@ -25,4 +25,4 @@ This area contains hardware and software information available to protect oursel
 
 ## Personal behavior changes
 
-This area suggests tips for individual change we can make to protect ourselves. 
+A place for suggestions and tips for individual changes to better protect ourselves.
