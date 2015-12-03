@@ -5,11 +5,11 @@
 This covers the many areas that we as individuals are vulnerable to security breaches, information loss, and data leakage. 
 This might include private information from social media sites, personal device data, websites that harvest our information, and the ways that advertisers can gather and leverage data as well. 
 
-Data Security Best Practices: 
+**Data Security Best Practices: **
 * By device
 * In the offline world
 
-Understanding the Data You Generate: 
+**Understanding the Data You Generate: **
 * Social media data
 * Collected by advertisers
 * Ways your data can be used
