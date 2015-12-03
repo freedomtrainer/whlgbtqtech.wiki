@@ -9,11 +9,11 @@ Data Security Best Practices:
 * By device
 
 Understanding the Data You Generate: 
-* By Device
-* Social Media Data
-* For Advertisers
-* Ways This Data Can Be Used
-* Controlling the Data You Create
+* By device
+* Social media data
+* For advertisers
+* Ways your data can be used
+* Controlling the data You create
 
 ## Personal rights and responsibilities/legal
 
