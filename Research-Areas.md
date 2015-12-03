@@ -10,6 +10,7 @@ Data Security Best Practices:
 Understanding the Data You Generate: 
 * By Device
 * Social Media Data
+* For Advertisers
 * Ways This Data Can Be Used
 * Controlling the Data You Create
 
@@ -21,6 +22,6 @@ This area covers legal documentation on personal rights, as well as what we can 
 
 This area contains hardware and software information available to protect ourselves against security breaches and information vulnerabilities. 
 
-## Personal Behavior change
+## Personal behavior changes
 
 This area suggests tips for individual change we can make to protect ourselves. 
